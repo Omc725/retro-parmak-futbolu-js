@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/retro-parmak-futbolu-js/sw.js', { scope: '/retro-parmak-futbolu-js/' })})}
